@@ -33,12 +33,33 @@ brew install --cask eoleedi/tap/<cask>
 <details>
   <summary>Formulae list</summary>
   <ul>
+    <li><a href="#cowl-cli">cowl (CLI)</a></li>
     <li><a href="#mac-upkeep">mac-upkeep</a></li>
     <li><a href="#qrrs">qrrs</a></li>
     <li><a href="#timetree-exporter">timetree-exporter</a></li>
     <li><a href="#wifi-loc-control">wifi-loc-control</a></li>
   </ul>
 </details>
+
+### `cowl` (CLI)
+
+<a id="cowl-cli"></a>
+
+[Source](https://github.com/eoleedi/cowl) · [Formula](Formula/cowl.rb)
+
+Hide unwanted HDMI and DisplayPort monitor audio outputs on Apple Silicon Macs
+running macOS Ventura or later. Experimental; uses private macOS APIs.
+Current release: [0.1.0](https://github.com/eoleedi/cowl/releases/tag/v0.1.0).
+
+```bash
+brew install --formula eoleedi/tap/cowl
+cowl --setup
+cowl --check
+brew services start cowl
+```
+
+Use the app or the service, not both. Stop the service with `brew services stop cowl`.
+When upgrading from the old name, stop `hide-monitor-audio` first.
 
 ### `mac-upkeep`
 
@@ -101,9 +122,29 @@ brew services start wifi-loc-control
 <details>
   <summary>Casks list</summary>
   <ul>
+    <li><a href="#cowl-app">cowl (app)</a></li>
     <li><a href="#flow-translate">flow-translate</a></li>
   </ul>
 </details>
+
+### `cowl` (app)
+
+<a id="cowl-app"></a>
+
+[Source](https://github.com/eoleedi/cowl) · [Cask](Casks/cowl.rb)
+
+Native menu-bar app for hiding unwanted monitor audio outputs. Select monitors,
+pause/resume, and optionally launch at login. Apple Silicon, macOS Ventura or later.
+This experimental release is ad-hoc signed, not notarized. The cask automatically
+removes its quarantine attribute; Developer ID verification is unavailable.
+
+```bash
+brew install --cask eoleedi/tap/cowl
+open -a Cowl
+```
+
+Do not enable the CLI service at the same time. Disable Launch at Login and quit
+Cowl before uninstalling. Preferences and EDID backups are preserved.
 
 ### `flow-translate`
 
