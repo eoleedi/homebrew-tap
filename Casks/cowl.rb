@@ -1,6 +1,6 @@
 cask "cowl" do
-  version "0.1.0"
-  sha256 "0a6be146d2cb8b0f72f5f35ff796e01138ff5a2505599175fd398b12c7c141c7"
+  version "0.1.1"
+  sha256 "61a949bc4d96dc5b07f4c2f1de6f70ea88149f3d272c065b18715a296c76302b"
 
   url "https://github.com/eoleedi/cowl/releases/download/v#{version}/Cowl-#{version}.zip"
   name "Cowl"
