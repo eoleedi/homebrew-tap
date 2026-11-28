@@ -45,7 +45,7 @@ brew install --cask eoleedi/tap/<cask>
 
 <a id="cowl-cli"></a>
 
-[Source](https://github.com/eoleedi/cowl) · [Formula](Formula/cowl.rb)
+[![Source](https://img.shields.io/badge/eoleedi-cowl-grey?logo=github&color=181717)](https://github.com/eoleedi/cowl) [![Formula](https://img.shields.io/badge/Formula-cowl-grey?logo=ruby&color=FBB040&logoColor=CC342D)](Formula/cowl.rb)
 
 Hide unwanted HDMI and DisplayPort monitor audio outputs on Apple Silicon Macs
 running macOS Ventura or later. Experimental; uses private macOS APIs.
@@ -131,7 +131,7 @@ brew services start wifi-loc-control
 
 <a id="cowl-app"></a>
 
-[Source](https://github.com/eoleedi/cowl) · [Cask](Casks/cowl.rb)
+[![Source](https://img.shields.io/badge/eoleedi-cowl-grey?logo=github&color=181717)](https://github.com/eoleedi/cowl) [![Cask](https://img.shields.io/badge/Cask-cowl-grey?logo=ruby&color=FBB040&logoColor=CC342D)](Casks/cowl.rb)
 
 Native menu-bar app for hiding unwanted monitor audio outputs. Select monitors,
 pause/resume, and optionally launch at login. Apple Silicon, macOS Ventura or later.
