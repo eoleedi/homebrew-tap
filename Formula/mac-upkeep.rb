@@ -1,8 +1,8 @@
 class MacUpkeep < Formula
   desc "Terminal interface for concurrent macOS maintenance tasks"
   homepage "https://github.com/eoleedi/mac-upkeep"
-  url "https://github.com/eoleedi/mac-upkeep/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "d76faca60a7af10f457921a6efc5dd3cd12e38780cf1c12bcc7b192cec8d496e"
+  url "https://github.com/eoleedi/mac-upkeep/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "c63cd626ec996ee32ee4dfaae850c3f33f9497fb2817f47592e812d173fb99e8"
   head "https://github.com/eoleedi/mac-upkeep.git", branch: "main"
 
   depends_on "go" => :build
