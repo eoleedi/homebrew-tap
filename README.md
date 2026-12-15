@@ -36,6 +36,7 @@ brew install --cask eoleedi/tap/<cask>
     <li><a href="#cowl-cli">cowl (CLI)</a></li>
     <li><a href="#mac-upkeep">mac-upkeep</a></li>
     <li><a href="#qrrs">qrrs</a></li>
+    <li><a href="#soyal-logger">soyal-logger</a></li>
     <li><a href="#timetree-exporter">timetree-exporter</a></li>
     <li><a href="#wifi-loc-control">wifi-loc-control</a></li>
   </ul>
@@ -90,6 +91,20 @@ CLI QR code generator and reader.
 ```bash
 brew install eoleedi/tap/qrrs
 ```
+
+### `soyal-logger`
+
+[![Source](https://img.shields.io/badge/eoleedi-soyal--logger-grey?logo=github&color=181717)](https://github.com/eoleedi/soyal-logger) [![Formula](https://img.shields.io/badge/Formula-soyal--logger-grey?logo=ruby&color=FBB040&logoColor=CC342D)](Formula/soyal-logger.rb)
+
+Receive SOYAL access controller attendance (打卡) events and save them as daily CSV files in a folder you choose.
+
+```bash
+brew install eoleedi/tap/soyal-logger
+soyal-logger --init --output-dir ~/SoyalData
+brew services start soyal-logger
+```
+
+On the controller's Network Setting page, set Message Server IP 1st to this Mac's IP address and Message Port 1st to `8031`.
 
 ### `timetree-exporter`
 
