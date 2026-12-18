@@ -36,7 +36,7 @@ brew install --cask eoleedi/tap/<cask>
     <li><a href="#cowl-cli">cowl (CLI)</a></li>
     <li><a href="#mac-upkeep">mac-upkeep</a></li>
     <li><a href="#qrrs">qrrs</a></li>
-    <li><a href="#soyal-logger">soyal-logger</a></li>
+    <li><a href="#soyal-logger">soyal-logger (CLI)</a></li>
     <li><a href="#timetree-exporter">timetree-exporter</a></li>
     <li><a href="#wifi-loc-control">wifi-loc-control</a></li>
   </ul>
@@ -92,7 +92,9 @@ CLI QR code generator and reader.
 brew install eoleedi/tap/qrrs
 ```
 
-### `soyal-logger`
+### `soyal-logger` (CLI)
+
+<a id="soyal-logger"></a>
 
 [![Source](https://img.shields.io/badge/eoleedi-soyal--logger-grey?logo=github&color=181717)](https://github.com/eoleedi/soyal-logger) [![Formula](https://img.shields.io/badge/Formula-soyal--logger-grey?logo=ruby&color=FBB040&logoColor=CC342D)](Formula/soyal-logger.rb)
 
@@ -105,6 +107,7 @@ brew services start soyal-logger
 ```
 
 On the controller's Network Setting page, set Message Server IP 1st to this Mac's IP address and Message Port 1st to `8031`.
+For a menu bar status icon with alerts, install the [`soyal-logger` app](#soyal-logger-app).
 
 ### `timetree-exporter`
 
@@ -139,6 +142,7 @@ brew services start wifi-loc-control
   <ul>
     <li><a href="#cowl-app">cowl (app)</a></li>
     <li><a href="#flow-translate">flow-translate</a></li>
+    <li><a href="#soyal-logger-app">soyal-logger (app)</a></li>
   </ul>
 </details>
 
@@ -170,6 +174,24 @@ Local real-time bilingual captions, transcripts, and meeting summaries.
 ```bash
 brew install --cask eoleedi/tap/flow-translate
 ```
+
+### `soyal-logger` (app)
+
+<a id="soyal-logger-app"></a>
+
+[![Source](https://img.shields.io/badge/eoleedi-soyal--logger-grey?logo=github&color=181717)](https://github.com/eoleedi/soyal-logger) [![Cask](https://img.shields.io/badge/Cask-soyal--logger-grey?logo=ruby&color=FBB040&logoColor=CC342D)](Casks/soyal-logger.rb)
+
+Menu bar app for the soyal-logger service: shows whether punches are being recorded and
+notifies you when the service stops, fails to start or can't save. Installs the service
+too if it is missing. macOS Ventura or later. Ad-hoc signed, not notarized; the cask
+removes its quarantine attribute.
+
+```bash
+brew install --cask eoleedi/tap/soyal-logger
+open -a "Soyal Logger"
+```
+
+It opens at every login after the first launch (turn off with **Open at Login** in its menu).
 
 ## Credits
 
