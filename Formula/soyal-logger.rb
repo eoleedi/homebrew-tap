@@ -3,8 +3,8 @@ class SoyalLogger < Formula
 
   desc "Receive SOYAL access controller attendance events and save them as daily CSV"
   homepage "https://github.com/eoleedi/soyal-logger"
-  url "https://github.com/eoleedi/soyal-logger/releases/download/v0.2.1/soyal-logger-0.2.1.tar.gz"
-  sha256 "0b3933a5b5f97101401ca54a1df315867e176491a9a844cfed391fdc013ee5b5"
+  url "https://github.com/eoleedi/soyal-logger/releases/download/v0.2.2/soyal-logger-0.2.2.tar.gz"
+  sha256 "a366a4ed1567ef907faa0d0fa4895048afb67f423660593ab10a7f53b29e44fe"
   license "MIT"
 
   depends_on :macos
