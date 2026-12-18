@@ -1,6 +1,6 @@
 cask "soyal-logger" do
-  version "0.3.0"
-  sha256 "453dcc77619d64636bf07c1ee274fc03ca3a9d0f9dcc6634b77a23c048f4392b"
+  version "0.3.1"
+  sha256 "1aa91d4a766b12f32c1bc3c84adde26d4546d081739872377ad24600a73bc108"
 
   url "https://github.com/eoleedi/soyal-logger/releases/download/v#{version}/SoyalLogger-#{version}.zip"
   name "Soyal Logger"

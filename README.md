@@ -108,6 +108,7 @@ brew services start soyal-logger
 
 On the controller's Network Setting page, set Message Server IP 1st to this Mac's IP address and Message Port 1st to `8031`.
 For a menu bar status icon with alerts, install the [`soyal-logger` app](#soyal-logger-app).
+It runs while you are logged in; `soyal-logger --start-at-boot` runs it from boot instead, also when no one is logged in.
 
 ### `timetree-exporter`
 
